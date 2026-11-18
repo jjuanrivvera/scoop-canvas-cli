@@ -1,12 +1,12 @@
 {
-    "version": "1.15.7",
+    "version": "1.15.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/canvas-cli/releases/download/v1.15.7/canvas-cli_windows_x86_64.zip",
+            "url": "https://github.com/jjuanrivvera/canvas-cli/releases/download/v1.15.8/canvas-cli_windows_x86_64.zip",
             "bin": [
                 "canvas.exe"
             ],
-            "hash": "002e6fd48c496a8f74d475722d3b622e2e46399150ac44cd1d9f2de0edc7873b"
+            "hash": "33b519f1b6baf2bbba560517b7e2d7171da70de35927830032ea805a35708b34"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/canvas-cli",
